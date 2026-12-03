@@ -17,7 +17,7 @@
       <b-navbar-item v-if="!hideOffers" v-scroll-to="'#offers'" tag="router-link" to="/#offers">
         Offers
       </b-navbar-item>
-      <b-navbar-dropdown label="More">
+      <b-navbar-dropdown label="More" collapsible>
         <b-navbar-item tag="router-link" :to="{ name: 'gift-vouchers' }">
           Gift vouchers
         </b-navbar-item>
