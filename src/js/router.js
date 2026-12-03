@@ -44,6 +44,7 @@ import TeamProfile from "./components/team/TeamProfile.vue";
 import JasmineMove from "./views/JasmineMove.vue";
 import LilyMove from "./views/LilyMove.vue";
 import Lapsed from "./components/offers/lapsed/Lapsed.vue";
+import GiftVouchers from "./views/GiftVouchers.vue";
 
 Vue.use(Router)
 
@@ -197,7 +198,7 @@ const router = new Router({
         {
             path: '/gift-voucher',
             name: 'gift-voucher',
-            beforeEnter() {location.href = 'https://gift-cards.phorest.com/salons/basehairacademy'}
+            beforeEnter() {location.href = 'https://www.phorest.com/salon/basehairacademy/buy/voucher'}
         },
         {
             path: '/reopening',
@@ -298,6 +299,11 @@ const router = new Router({
             name: 'new-prices',
             component: PriceIncrease,
 
+        },
+        {
+            path: '/gift-vouchers',
+            name: 'gift-vouchers',
+            component: GiftVouchers,
         },
         {
             path: '/:notFound(.*)', redirect: '/'

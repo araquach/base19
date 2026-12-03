@@ -18,6 +18,9 @@
         Offers
       </b-navbar-item>
       <b-navbar-dropdown label="More">
+        <b-navbar-item tag="router-link" :to="{ name: 'gift-vouchers' }">
+          Gift vouchers
+        </b-navbar-item>
         <b-navbar-item :to="{ name: 'policies' }" tag="router-link">
           Policies
         </b-navbar-item>
