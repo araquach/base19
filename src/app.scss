@@ -502,3 +502,83 @@ section.section {
     display: flex;
   }
 }
+
+/* Homepage actions and review flow */
+#home.base-home { background: none; }
+
+#home .base-home-hero {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 90px 16px 29px;
+  background-image:
+    linear-gradient(to bottom, transparent calc(100% - 182px), rgba(12,30,30,.8)),
+    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url('/dist/img/bgrounds/b6.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#home .base-home-brand {
+  width: min(36vw, 700px);
+  align-self: center;
+  justify-self: center;
+}
+
+#home .base-home-brand figure { margin-bottom: 2rem; }
+#home .base-home-brand .subtitle { font-family: Georgia, serif; }
+
+#home .base-home-hero .home-actions { width: min(100%, 744px); }
+
+#home .home-reviews {
+  background: #203739;
+}
+
+#home .home-reviews .review-feed {
+  position: static;
+  width: min(100%, 38rem);
+  margin: 0 auto;
+  padding: 2rem clamp(1rem, 5vw, 4rem);
+  text-align: center;
+}
+
+#home .home-reviews .review-feed p:first-of-type { font-size: 1rem; }
+#home .home-reviews .review-feed p { font-size: .8rem; }
+
+.base-footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2.5rem 1rem;
+  background: #203739;
+}
+
+.base-footer-social a { display: inline-flex; width: 36px; height: 36px; }
+.base-footer-social img { width: 100%; height: 100%; }
+.base-footer-social a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+
+.hero-body.show.columns { margin-left: 0; margin-right: 0; }
+
+.mobile-actions-bar { display: none; }
+
+@media (max-width: 768px) {
+  .app-shell { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+  .mobile-actions-bar {
+    position: fixed;
+    z-index: 40;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+  }
+  #home .base-home-hero {
+    padding: 86px 16px max(24px, env(safe-area-inset-bottom));
+  }
+  #home .base-home-brand { width: min(70vw, 400px); }
+  #home .base-home-hero .home-actions { display: none; }
+}

@@ -9,6 +9,11 @@
     <Joinus id="joinus"/>
     <Models id="models"/>
     <Contact id="contact"/>
+    <footer class="base-footer-social" aria-label="Base social media">
+      <a href="https://www.instagram.com/basehairdressing/"><img src="/dist/img/home/social/Insta2.svg" alt="Instagram"></a>
+      <a href="https://www.facebook.com/basehairdressing/"><img src="/dist/img/home/social/fb.svg" alt="Facebook"></a>
+      <a href="https://www.pinterest.co.uk/basehairdressing/"><img src="/dist/img/home/social/pinterest.svg" alt="Pinterest"></a>
+    </footer>
   </div>
 </template>
 <script>

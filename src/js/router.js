@@ -21,6 +21,7 @@ import ModelsInfo from "./components/models/ModelsInfo"
 import ContactInfo from "./components/contact/ContactInfo"
 import Reopening from "./components/corona/Reopening"
 import calcRoutes from "araquach-price-calc/router/calcRoutes"
+import PricesIntro from "./views/PricesIntro"
 import Quote from "./components/quote/Quote"
 import LinkTree from "./components/linktree/LinkTree"
 import Leaver from "./components/leaver/Leaver"
@@ -45,6 +46,7 @@ import JasmineMove from "./views/JasmineMove.vue";
 import LilyMove from "./views/LilyMove.vue";
 import Lapsed from "./components/offers/lapsed/Lapsed.vue";
 import GiftVouchers from "./views/GiftVouchers.vue";
+import DecemberInfo from "./views/DecemberInfo.vue";
 
 Vue.use(Router)
 
@@ -206,7 +208,7 @@ const router = new Router({
             component: Reopening
         },
 
-        ...calcRoutes,
+        ...calcRoutes.map(route => route.name === 'prices' ? { ...route, component: PricesIntro } : route),
 
         {
             path: '/quote/:link',
@@ -304,6 +306,11 @@ const router = new Router({
             path: '/gift-vouchers',
             name: 'gift-vouchers',
             component: GiftVouchers,
+        },
+        {
+            path: 'december',
+            name: 'december-info',
+            component: DecemberInfo,
         },
         {
             path: '/:notFound(.*)', redirect: '/'
