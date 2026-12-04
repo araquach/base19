@@ -308,7 +308,7 @@ const router = new Router({
             component: GiftVouchers,
         },
         {
-            path: 'december',
+            path: '/december',
             name: 'december-info',
             component: DecemberInfo,
         },

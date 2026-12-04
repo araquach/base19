@@ -4,6 +4,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {{block "meta" .}}
+    {{if eq .ogUrl "https://www.basehairdressing.com/december"}}
+        <title>December at Base | Base Hairdressing</title>
+        <meta name="description" content="Christmas is here and the salon is buzzing. December is our busiest month of the year and every chair is in use.">
+        <meta property="og:title" content="December at Base">
+        <meta property="og:description" content="Christmas is here and the salon is buzzing. December is our busiest month of the year and every chair is in use.">
+        <meta property="og:image" content="https://www.basehairdressing.com/dist/img/december/header.jpg">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="628">
+    {{else}}
         <title>Base Hairdressing | {{.ogTitle}} | Hairdressers in Warrington</title>
         <meta name="description" content="{{.ogDescription}}">
         <meta property="og:title" content="{{.ogTitle}}">
@@ -11,6 +20,7 @@
         <meta property="og:image" content="{{.ogImage}}">
         <meta property="og:image:width" content="{{.ogImageWidth}}">
         <meta property="og:image:height" content="{{.ogImageHeight}}">
+    {{end}}
         <meta property="og:url" content="{{.ogUrl}}">
     {{end}}
     <!-- Pinterest Verification -->
