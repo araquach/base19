@@ -41,8 +41,8 @@
             <p>We will provide hand sanitiser.
               We will have this on the front desk and on each styling station - please sanitize your hands on arrival.</p>
             <h3 class="title is-4">Cancellation Policy</h3>
-            <p>As we have extremely long lists of people to get through we are having to introduce a cancellation policy. This will mean we require <strong>48 hours notice</strong> prior to cancelling an appointment, <span class="has-text-danger">if less than 48 hours or not giving any notice we will have to charge 50% of the appointment time. </span>
-              So please if you can let us know as soon as possible for any cancellations we will greatly appreciate it at this crazy time.</p>
+            <p>Please give us at least 48 hours' notice if you need to cancel or move your appointment. For the current
+              charges, including late cancellations and missed appointments, please read our <router-link :to="{ name: 'policies' }">salon policies</router-link>.</p>
           </div>
         </div>
         <div class="level is-mobile">

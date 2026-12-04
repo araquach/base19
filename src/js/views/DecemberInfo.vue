@@ -22,7 +22,7 @@
       <section>
         <h2>Need to cancel or move?</h2>
         <p>Life gets hectic at Christmas, we totally get it. If you need to cancel or move your appointment, just give us at least 48 hours' notice so someone else can grab the space.</p>
-        <p>Changes within 48 hours may be charged in full. Let us know before then and any deposit you've paid stays with us as credit, ready to use at Base or either of our sister salons.</p>
+        <p>Cancel or move your appointment within 48 hours and you'll be charged at least 50% of the appointment price. If you don't turn up, you'll be charged the full price. Cancel with at least 48 hours' notice and any deposit you've paid stays with us as credit, ready to use at Base or either of our sister salons.</p>
         <p>You can read our full salon policies <router-link :to="{ name: 'policies' }">here</router-link>.</p>
       </section>
 

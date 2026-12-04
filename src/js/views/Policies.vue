@@ -15,12 +15,16 @@
             Neither staff,
             nor Phorest staff will have access to the raw card details at any stage.</strong></p>
           <p>Phorest uses tokenisation, which means that when you save your card details, the system doesn't store the
-            actual credit card number. Instead, it generates a unique token that represents your card.
-            Cancellations or changes within 48 hours of your appointment may result in the full amount being charged to
-            the card on file.</p>
-          <p>If you cancel your appointment entirely before the 48 Hour period, your deposit will be <strong>retained as
-            credit</strong>, which you can use in
-            <strong>any of our three salons</strong> at a later date.</p>
+            actual credit card number. Instead, it generates a unique token that represents your card.</p>
+          <p>Please give us at least 48 hours' notice if you need to cancel or move your appointment. If you cancel or
+            move it within 48 hours, you'll be charged a minimum of <strong>50% of the appointment price</strong>. If
+            you don't turn up, you'll be charged <strong>100% of the appointment price</strong>.</p>
+          <p>We know life happens, and we don't apply these charges lightly. They help protect the earnings of our
+            employed and self-employed team when we can't fill an appointment at short notice. Thanks for
+            understanding.</p>
+          <p>If you cancel your appointment entirely with at least 48 hours' notice, your deposit will be
+            <strong>retained as credit</strong>, which you can use in <strong>any of our three salons</strong> at a later
+            date.</p>
           <hr>
           <h2 class="title is-3 has-text-white">Late Arrival Policy</h2>
           <p>We understand that things happen! However, arriving late for your appointment can affect your service and
