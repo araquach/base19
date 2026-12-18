@@ -53,6 +53,10 @@ Vue.use(Router)
 const router = new Router({
     mode: 'history',
     scrollBehavior (to, from, savedPosition) {
+        if (to.name === 'team' && from.name === 'team-detail') {
+            // TeamAll restores the position after its async cards have rendered.
+            return { x: 0, y: 0 }
+        }
         if (to.hash) {
             return {
                 selector: to.hash,

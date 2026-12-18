@@ -3,7 +3,7 @@
         <h1 class="title is-3">The Base Team</h1>
 
         <div class="columns is-multiline">
-            <div v-for="(tm, id) in teamMembers" class="section column is-4">
+            <div v-for="tm in teamMembers" :id="tm.slug" :key="tm.slug" class="section column is-4">
               <router-link :to="{ name: 'team-detail', params: { slug: tm.slug } }">
                     <div class="card has-background-black">
                         <div class="card-image">
@@ -41,7 +41,14 @@
 </template>
 
 <script>
+  let teamScrollPosition = null
+
   export default {
+        beforeRouteEnter(to, from, next) {
+            if (from.name !== 'team-detail') teamScrollPosition = null
+            next()
+        },
+
         data() {
             return {
                 teamMembers: []
@@ -49,10 +56,28 @@
         },
 
         mounted() {
+            const savedPosition = teamScrollPosition
+            teamScrollPosition = null
+
             axios
                 .get('/api/team')
                 .then(r => r.data)
-                .then(r => this.teamMembers = r)
+                .then(r => {
+                    this.teamMembers = r
+                    this.$nextTick(() => {
+                        if (savedPosition !== null) {
+                            window.scrollTo(0, savedPosition)
+                        } else if (this.$route.hash) {
+                            const member = document.getElementById(this.$route.hash.slice(1))
+                            if (member) member.scrollIntoView()
+                        }
+                    })
+                })
+        },
+
+        beforeRouteLeave(to, from, next) {
+            teamScrollPosition = to.name === 'team-detail' ? window.scrollY : null
+            next()
         }
     }
 </script>
